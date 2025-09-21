@@ -1,3 +1,9 @@
+## Version 1.4
+
+#### September 2025
+
+- Removed Kit syntax and Clips
+
 ## Version 1.3.1
 
 ##### April 2022
